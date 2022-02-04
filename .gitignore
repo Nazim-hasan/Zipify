@@ -4,6 +4,6 @@ example.zip*
 npm-debug.log
 .DS_Store
 *.env
-.vscode/
 *.zip
 *.gz
+config.bat
